@@ -1,0 +1,46 @@
+## Build and project-related files ##
+# Xcode build artifacts
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.xcmappingmodel
+*.xccurrentgamedata
+*.xcuserstate
+!default.xcuserstate
+
+# Derived Data
+DerivedData/
+
+# Logs and user data
+*.log
+Debug/
+*.[Dd]SYM
+.DS_Store
+
+# User-specific project settings
+xcuserdata/
+
+# Swift Package Manager (if used)
+.swiftpm/
+.build/
+
+## Cocoapods (if used) ##
+Pods/
+!Podfile
+!Podfile.lock
+
+## Carthage (if used) ##
+Carthage/Build/
+
+## Other files ##
+# Playgrounds user data
+*.playground/xcuserdata
+
+# Playgrounds build artifacts
+*.playground/build/
+
+# Miscellaneous
+.vscode/ # If using VS Code for some aspects
+.idea/   # If using AppCode/JetBr

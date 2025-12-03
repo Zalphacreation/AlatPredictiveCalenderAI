@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C709A3D82EDEFDB900DDCF8C /* DiscardedTasksScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C709A3D72EDEFDB900DDCF8C /* DiscardedTasksScreen.swift */; };
+		C71B1D8D2EE07BA3000D1CA6 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = C71B1D8C2EE07BA3000D1CA6 /* .gitignore */; };
+		C725DCDC2EDE36F700BB5AF5 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C725DCDB2EDE36F700BB5AF5 /* TaskItem.swift */; };
+		C78958FD2EDD97790094168C /* AllSetScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78958FC2EDD97790094168C /* AllSetScreen.swift */; };
+		C78958FF2EDD997E0094168C /* CalenderScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78958FE2EDD997E0094168C /* CalenderScreen.swift */; };
+		C78959012EDD9A7E0094168C /* AlertCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959002EDD9A7E0094168C /* AlertCard.swift */; };
+		C78959032EDD9B580094168C /* PaymentRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959022EDD9B580094168C /* PaymentRow.swift */; };
+		C78959052EDD9B8B0094168C /* EditTaskDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959042EDD9B8B0094168C /* EditTaskDetailsView.swift */; };
+		C78959092EDDA3BD0094168C /* ConfirmPaymentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959082EDDA3BD0094168C /* ConfirmPaymentView.swift */; };
+		C789590B2EDDAC5C0094168C /* PaymentSuccessAnimatedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789590A2EDDAC5C0094168C /* PaymentSuccessAnimatedView.swift */; };
+		C789590D2EDDACB10094168C /* PinAuthorizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789590C2EDDACB10094168C /* PinAuthorizationView.swift */; };
+		C789590F2EDDAD250094168C /* ShakeEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789590E2EDDAD250094168C /* ShakeEffect.swift */; };
+		C78959112EDDB2050094168C /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959102EDDB2050094168C /* NotificationsView.swift */; };
+		C78959132EDDB29D0094168C /* PaymentInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959122EDDB29D0094168C /* PaymentInfo.swift */; };
+		C78959152EDDB2E80094168C /* ReminderCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959142EDDB2E80094168C /* ReminderCardView.swift */; };
+		C78959172EDDE1130094168C /* HelperStructs.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78959162EDDE1130094168C /* HelperStructs.swift */; };
+		C789DB642EDD82B8000BDB26 /* AlatPredictiveAiCalenderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB632EDD82B8000BDB26 /* AlatPredictiveAiCalenderApp.swift */; };
+		C789DB662EDD82B8000BDB26 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB652EDD82B8000BDB26 /* ContentView.swift */; };
+		C789DB682EDD82BA000BDB26 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C789DB672EDD82BA000BDB26 /* Assets.xcassets */; };
+		C789DB6B2EDD82BA000BDB26 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C789DB6A2EDD82BA000BDB26 /* Preview Assets.xcassets */; };
+		C789DB752EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB742EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.swift */; };
+		C789DB7F2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB7E2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.swift */; };
+		C789DB812EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB802EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITestsLaunchTests.swift */; };
+		C789DB8E2EDD85DE000BDB26 /* UIHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB8D2EDD85DE000BDB26 /* UIHeader.swift */; };
+		C789DB902EDD86F2000BDB26 /* FeatureRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB8F2EDD86F2000BDB26 /* FeatureRow.swift */; };
+		C789DB922EDD88C7000BDB26 /* SuggestedTaskScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB912EDD88C7000BDB26 /* SuggestedTaskScreen.swift */; };
+		C789DB942EDD894E000BDB26 /* TaskCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C789DB932EDD894E000BDB26 /* TaskCardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C789DB712EDD82BA000BDB26 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C789DB582EDD82B8000BDB26 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C789DB5F2EDD82B8000BDB26;
+			remoteInfo = AlatPredictiveAiCalender;
+		};
+		C789DB7B2EDD82BA000BDB26 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C789DB582EDD82B8000BDB26 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C789DB5F2EDD82B8000BDB26;
+			remoteInfo = AlatPredictiveAiCalender;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C709A3D72EDEFDB900DDCF8C /* DiscardedTasksScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscardedTasksScreen.swift; sourceTree = "<group>"; };
+		C71B1D8C2EE07BA3000D1CA6 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		C725DCDB2EDE36F700BB5AF5 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		C78958FC2EDD97790094168C /* AllSetScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllSetScreen.swift; sourceTree = "<group>"; };
+		C78958FE2EDD997E0094168C /* CalenderScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalenderScreen.swift; sourceTree = "<group>"; };
+		C78959002EDD9A7E0094168C /* AlertCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertCard.swift; sourceTree = "<group>"; };
+		C78959022EDD9B580094168C /* PaymentRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentRow.swift; sourceTree = "<group>"; };
+		C78959042EDD9B8B0094168C /* EditTaskDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTaskDetailsView.swift; sourceTree = "<group>"; };
+		C78959082EDDA3BD0094168C /* ConfirmPaymentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmPaymentView.swift; sourceTree = "<group>"; };
+		C789590A2EDDAC5C0094168C /* PaymentSuccessAnimatedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentSuccessAnimatedView.swift; sourceTree = "<group>"; };
+		C789590C2EDDACB10094168C /* PinAuthorizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinAuthorizationView.swift; sourceTree = "<group>"; };
+		C789590E2EDDAD250094168C /* ShakeEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShakeEffect.swift; sourceTree = "<group>"; };
+		C78959102EDDB2050094168C /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		C78959122EDDB29D0094168C /* PaymentInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentInfo.swift; sourceTree = "<group>"; };
+		C78959142EDDB2E80094168C /* ReminderCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCardView.swift; sourceTree = "<group>"; };
+		C78959162EDDE1130094168C /* HelperStructs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperStructs.swift; sourceTree = "<group>"; };
+		C789DB602EDD82B8000BDB26 /* AlatPredictiveAiCalender.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlatPredictiveAiCalender.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C789DB632EDD82B8000BDB26 /* AlatPredictiveAiCalenderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlatPredictiveAiCalenderApp.swift; sourceTree = "<group>"; };
+		C789DB652EDD82B8000BDB26 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C789DB672EDD82BA000BDB26 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C789DB6A2EDD82BA000BDB26 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C789DB702EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlatPredictiveAiCalenderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C789DB742EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlatPredictiveAiCalenderTests.swift; sourceTree = "<group>"; };
+		C789DB7A2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlatPredictiveAiCalenderUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C789DB7E2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlatPredictiveAiCalenderUITests.swift; sourceTree = "<group>"; };
+		C789DB802EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlatPredictiveAiCalenderUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		C789DB8D2EDD85DE000BDB26 /* UIHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIHeader.swift; sourceTree = "<group>"; };
+		C789DB8F2EDD86F2000BDB26 /* FeatureRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureRow.swift; sourceTree = "<group>"; };
+		C789DB912EDD88C7000BDB26 /* SuggestedTaskScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestedTaskScreen.swift; sourceTree = "<group>"; };
+		C789DB932EDD894E000BDB26 /* TaskCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskCardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C789DB5D2EDD82B8000BDB26 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB6D2EDD82BA000BDB26 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB772EDD82BA000BDB26 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C789DB572EDD82B8000BDB26 = {
+			isa = PBXGroup;
+			children = (
+				C789DB622EDD82B8000BDB26 /* AlatPredictiveAiCalender */,
+				C789DB7D2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests */,
+				C789DB732EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests */,
+				C789DB612EDD82B8000BDB26 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C789DB612EDD82B8000BDB26 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C789DB602EDD82B8000BDB26 /* AlatPredictiveAiCalender.app */,
+				C789DB702EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.xctest */,
+				C789DB7A2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C789DB622EDD82B8000BDB26 /* AlatPredictiveAiCalender */ = {
+			isa = PBXGroup;
+			children = (
+				C789DB632EDD82B8000BDB26 /* AlatPredictiveAiCalenderApp.swift */,
+				C71B1D8C2EE07BA3000D1CA6 /* .gitignore */,
+				C789DB652EDD82B8000BDB26 /* ContentView.swift */,
+				C789DB912EDD88C7000BDB26 /* SuggestedTaskScreen.swift */,
+				C789DB932EDD894E000BDB26 /* TaskCardView.swift */,
+				C78958FC2EDD97790094168C /* AllSetScreen.swift */,
+				C709A3D72EDEFDB900DDCF8C /* DiscardedTasksScreen.swift */,
+				C78959022EDD9B580094168C /* PaymentRow.swift */,
+				C78958FE2EDD997E0094168C /* CalenderScreen.swift */,
+				C725DCDB2EDE36F700BB5AF5 /* TaskItem.swift */,
+				C789590A2EDDAC5C0094168C /* PaymentSuccessAnimatedView.swift */,
+				C78959162EDDE1130094168C /* HelperStructs.swift */,
+				C78959102EDDB2050094168C /* NotificationsView.swift */,
+				C789590C2EDDACB10094168C /* PinAuthorizationView.swift */,
+				C78959122EDDB29D0094168C /* PaymentInfo.swift */,
+				C78959142EDDB2E80094168C /* ReminderCardView.swift */,
+				C78959002EDD9A7E0094168C /* AlertCard.swift */,
+				C789590E2EDDAD250094168C /* ShakeEffect.swift */,
+				C78959042EDD9B8B0094168C /* EditTaskDetailsView.swift */,
+				C78959082EDDA3BD0094168C /* ConfirmPaymentView.swift */,
+				C789DB8F2EDD86F2000BDB26 /* FeatureRow.swift */,
+				C789DB8D2EDD85DE000BDB26 /* UIHeader.swift */,
+				C789DB672EDD82BA000BDB26 /* Assets.xcassets */,
+				C789DB692EDD82BA000BDB26 /* Preview Content */,
+			);
+			path = AlatPredictiveAiCalender;
+			sourceTree = "<group>";
+		};
+		C789DB692EDD82BA000BDB26 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C789DB6A2EDD82BA000BDB26 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		C789DB732EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests */ = {
+			isa = PBXGroup;
+			children = (
+				C789DB742EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.swift */,
+			);
+			path = AlatPredictiveAiCalenderTests;
+			sourceTree = "<group>";
+		};
+		C789DB7D2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C789DB7E2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.swift */,
+				C789DB802EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITestsLaunchTests.swift */,
+			);
+			path = AlatPredictiveAiCalenderUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C789DB5F2EDD82B8000BDB26 /* AlatPredictiveAiCalender */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C789DB842EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalender" */;
+			buildPhases = (
+				C789DB5C2EDD82B8000BDB26 /* Sources */,
+				C789DB5D2EDD82B8000BDB26 /* Frameworks */,
+				C789DB5E2EDD82B8000BDB26 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlatPredictiveAiCalender;
+			productName = AlatPredictiveAiCalender;
+			productReference = C789DB602EDD82B8000BDB26 /* AlatPredictiveAiCalender.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C789DB6F2EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C789DB872EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalenderTests" */;
+			buildPhases = (
+				C789DB6C2EDD82BA000BDB26 /* Sources */,
+				C789DB6D2EDD82BA000BDB26 /* Frameworks */,
+				C789DB6E2EDD82BA000BDB26 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C789DB722EDD82BA000BDB26 /* PBXTargetDependency */,
+			);
+			name = AlatPredictiveAiCalenderTests;
+			productName = AlatPredictiveAiCalenderTests;
+			productReference = C789DB702EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C789DB792EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C789DB8A2EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalenderUITests" */;
+			buildPhases = (
+				C789DB762EDD82BA000BDB26 /* Sources */,
+				C789DB772EDD82BA000BDB26 /* Frameworks */,
+				C789DB782EDD82BA000BDB26 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C789DB7C2EDD82BA000BDB26 /* PBXTargetDependency */,
+			);
+			name = AlatPredictiveAiCalenderUITests;
+			productName = AlatPredictiveAiCalenderUITests;
+			productReference = C789DB7A2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C789DB582EDD82B8000BDB26 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					C789DB5F2EDD82B8000BDB26 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					C789DB6F2EDD82BA000BDB26 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = C789DB5F2EDD82B8000BDB26;
+					};
+					C789DB792EDD82BA000BDB26 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = C789DB5F2EDD82B8000BDB26;
+					};
+				};
+			};
+			buildConfigurationList = C789DB5B2EDD82B8000BDB26 /* Build configuration list for PBXProject "AlatPredictiveAiCalender" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C789DB572EDD82B8000BDB26;
+			productRefGroup = C789DB612EDD82B8000BDB26 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C789DB5F2EDD82B8000BDB26 /* AlatPredictiveAiCalender */,
+				C789DB6F2EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests */,
+				C789DB792EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C789DB5E2EDD82B8000BDB26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C789DB6B2EDD82BA000BDB26 /* Preview Assets.xcassets in Resources */,
+				C71B1D8D2EE07BA3000D1CA6 /* .gitignore in Resources */,
+				C789DB682EDD82BA000BDB26 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB6E2EDD82BA000BDB26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB782EDD82BA000BDB26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C789DB5C2EDD82B8000BDB26 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C78959172EDDE1130094168C /* HelperStructs.swift in Sources */,
+				C789DB662EDD82B8000BDB26 /* ContentView.swift in Sources */,
+				C789DB942EDD894E000BDB26 /* TaskCardView.swift in Sources */,
+				C789DB8E2EDD85DE000BDB26 /* UIHeader.swift in Sources */,
+				C78959032EDD9B580094168C /* PaymentRow.swift in Sources */,
+				C789DB642EDD82B8000BDB26 /* AlatPredictiveAiCalenderApp.swift in Sources */,
+				C78959052EDD9B8B0094168C /* EditTaskDetailsView.swift in Sources */,
+				C789DB902EDD86F2000BDB26 /* FeatureRow.swift in Sources */,
+				C78959112EDDB2050094168C /* NotificationsView.swift in Sources */,
+				C789590B2EDDAC5C0094168C /* PaymentSuccessAnimatedView.swift in Sources */,
+				C789590F2EDDAD250094168C /* ShakeEffect.swift in Sources */,
+				C725DCDC2EDE36F700BB5AF5 /* TaskItem.swift in Sources */,
+				C78959152EDDB2E80094168C /* ReminderCardView.swift in Sources */,
+				C78958FF2EDD997E0094168C /* CalenderScreen.swift in Sources */,
+				C78959132EDDB29D0094168C /* PaymentInfo.swift in Sources */,
+				C789DB922EDD88C7000BDB26 /* SuggestedTaskScreen.swift in Sources */,
+				C789590D2EDDACB10094168C /* PinAuthorizationView.swift in Sources */,
+				C78958FD2EDD97790094168C /* AllSetScreen.swift in Sources */,
+				C78959092EDDA3BD0094168C /* ConfirmPaymentView.swift in Sources */,
+				C709A3D82EDEFDB900DDCF8C /* DiscardedTasksScreen.swift in Sources */,
+				C78959012EDD9A7E0094168C /* AlertCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB6C2EDD82BA000BDB26 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C789DB752EDD82BA000BDB26 /* AlatPredictiveAiCalenderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C789DB762EDD82BA000BDB26 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C789DB7F2EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITests.swift in Sources */,
+				C789DB812EDD82BA000BDB26 /* AlatPredictiveAiCalenderUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C789DB722EDD82BA000BDB26 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C789DB5F2EDD82B8000BDB26 /* AlatPredictiveAiCalender */;
+			targetProxy = C789DB712EDD82BA000BDB26 /* PBXContainerItemProxy */;
+		};
+		C789DB7C2EDD82BA000BDB26 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C789DB5F2EDD82B8000BDB26 /* AlatPredictiveAiCalender */;
+			targetProxy = C789DB7B2EDD82BA000BDB26 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C789DB822EDD82BA000BDB26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C789DB832EDD82BA000BDB26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C789DB852EDD82BA000BDB26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AlatPredictiveAiCalender/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalender;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C789DB862EDD82BA000BDB26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AlatPredictiveAiCalender/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalender;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C789DB882EDD82BA000BDB26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalenderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlatPredictiveAiCalender.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AlatPredictiveAiCalender";
+			};
+			name = Debug;
+		};
+		C789DB892EDD82BA000BDB26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalenderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlatPredictiveAiCalender.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AlatPredictiveAiCalender";
+			};
+			name = Release;
+		};
+		C789DB8B2EDD82BA000BDB26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalenderUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlatPredictiveAiCalender;
+			};
+			name = Debug;
+		};
+		C789DB8C2EDD82BA000BDB26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bit.AlatPredictiveAiCalenderUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlatPredictiveAiCalender;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C789DB5B2EDD82B8000BDB26 /* Build configuration list for PBXProject "AlatPredictiveAiCalender" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C789DB822EDD82BA000BDB26 /* Debug */,
+				C789DB832EDD82BA000BDB26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C789DB842EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalender" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C789DB852EDD82BA000BDB26 /* Debug */,
+				C789DB862EDD82BA000BDB26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C789DB872EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalenderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C789DB882EDD82BA000BDB26 /* Debug */,
+				C789DB892EDD82BA000BDB26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C789DB8A2EDD82BA000BDB26 /* Build configuration list for PBXNativeTarget "AlatPredictiveAiCalenderUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C789DB8B2EDD82BA000BDB26 /* Debug */,
+				C789DB8C2EDD82BA000BDB26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C789DB582EDD82B8000BDB26 /* Project object */;
+}

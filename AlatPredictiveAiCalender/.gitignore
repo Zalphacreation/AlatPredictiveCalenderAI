@@ -1,0 +1,53 @@
+
+## Xcode
+.DS_Store
+*/xcuserdata/
+*/xcshareddata/WorkspaceSettings.xcsettings
+*.xccheckout
+*.xcscmblueprint
+*.xcuserstate
+
+## Build artifacts
+build/
+DerivedData/
+DerivedSources/
+*.o
+*.linkfilelist
+*.build
+
+## Swift Package Manager
+/.build
+/Packages
+/*.xcodeproj/project.xcworkspace/xcuserdata/
+.swiftpm
+
+## CocoaPods
+Pods/
+Podfile.lock
+*.xcworkspace
+
+## Carthage
+Carthage/Build/
+
+## Accidental macOS files
+*.swp
+*.lock
+Thumbs.db
+.DS_Store
+
+## Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+## Firebase / GoogleService files (optional)
+# GoogleService-Info.plist
+
+## User-specific files
+*.personal
+*.local
+*.env
+
+## Simulator device logs
+*/Library/Logs/CoreSimulator/*
